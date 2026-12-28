@@ -1,132 +1,132 @@
 {
   "horizon": "5d",
   "algoritma": "lightgbm",
-  "dilatih": "2026-12-21T20:07:07",
-  "baris_latih": 192062,
+  "dilatih": "2026-12-28T21:26:11",
+  "baris_latih": 192048,
   "jumlah_ticker": 294,
-  "akurasi_walk_forward": 0.5761,
-  "baseline_selalu_naik": 0.4142,
-  "auc": 0.5479,
+  "akurasi_walk_forward": 0.5753,
+  "baseline_selalu_naik": 0.4138,
+  "auc": 0.5459,
   "lolos_baseline": true,
   "folds": [
     {
       "fold": 1,
-      "n_train": 25911,
-      "n_test": 27623,
-      "akurasi": 0.5590268978749593,
-      "auc": 0.5340829842826621,
-      "brier": 0.24840530472740266,
-      "baseline_selalu_naik": 0.4145096477573037,
-      "uji_dari": "2024-07-16",
-      "uji_sampai": "2024-11-29",
+      "n_train": 25895,
+      "n_test": 27626,
+      "akurasi": 0.5537899080576268,
+      "auc": 0.5314268868086023,
+      "brier": 0.24957065480090188,
+      "baseline_selalu_naik": 0.4223919496126837,
+      "uji_dari": "2024-07-19",
+      "uji_sampai": "2024-12-04",
       "embargo_hari": 5
     },
     {
       "fold": 2,
-      "n_train": 53527,
-      "n_test": 27624,
-      "akurasi": 0.5952794671300319,
-      "auc": 0.5705945735686135,
-      "brier": 0.23597113746298873,
-      "baseline_selalu_naik": 0.39932667245873155,
-      "uji_dari": "2024-12-02",
-      "uji_sampai": "2025-05-07",
+      "n_train": 53517,
+      "n_test": 27613,
+      "akurasi": 0.5937782928330859,
+      "auc": 0.5666046874822182,
+      "brier": 0.23637511268919015,
+      "baseline_selalu_naik": 0.3985441639807337,
+      "uji_dari": "2024-12-05",
+      "uji_sampai": "2025-05-14",
       "embargo_hari": 5
     },
     {
       "fold": 3,
-      "n_train": 81165,
-      "n_test": 27414,
-      "akurasi": 0.5566863646312104,
-      "auc": 0.5572011780952519,
-      "brier": 0.24633446606008313,
-      "baseline_selalu_naik": 0.4496972349894215,
-      "uji_dari": "2025-05-08",
-      "uji_sampai": "2025-10-02",
+      "n_train": 81141,
+      "n_test": 27459,
+      "akurasi": 0.5621107833497214,
+      "auc": 0.5570096056963794,
+      "brier": 0.24522805225047087,
+      "baseline_selalu_naik": 0.4418223533267781,
+      "uji_dari": "2025-05-15",
+      "uji_sampai": "2025-10-07",
       "embargo_hari": 5
     },
     {
       "fold": 4,
-      "n_train": 108574,
-      "n_test": 27491,
-      "akurasi": 0.5616019788294351,
-      "auc": 0.5538986163799419,
-      "brier": 0.24428269696714675,
-      "baseline_selalu_naik": 0.44079880688225237,
-      "uji_dari": "2025-10-03",
-      "uji_sampai": "2026-02-25",
+      "n_train": 108598,
+      "n_test": 27489,
+      "akurasi": 0.5646622285277747,
+      "auc": 0.5515876408420199,
+      "brier": 0.24377896372989202,
+      "baseline_selalu_naik": 0.43271854196223947,
+      "uji_dari": "2025-10-08",
+      "uji_sampai": "2026-03-02",
       "embargo_hari": 5
     },
     {
       "fold": 5,
-      "n_train": 136070,
-      "n_test": 27302,
-      "akurasi": 0.5565160061533954,
-      "auc": 0.5180539539367434,
-      "brier": 0.24590779622819517,
-      "baseline_selalu_naik": 0.41564720533294264,
-      "uji_dari": "2026-02-26",
-      "uji_sampai": "2026-07-29",
+      "n_train": 136092,
+      "n_test": 27278,
+      "akurasi": 0.5433682821321211,
+      "auc": 0.5113384935644031,
+      "brier": 0.2487509757675099,
+      "baseline_selalu_naik": 0.4325830339467703,
+      "uji_dari": "2026-03-03",
+      "uji_sampai": "2026-08-03",
       "embargo_hari": 5
     },
     {
       "fold": 6,
-      "n_train": 163398,
-      "n_test": 27275,
-      "akurasi": 0.6277543538038497,
-      "auc": 0.55331278333084,
-      "brier": 0.2331925440909193,
-      "baseline_selalu_naik": 0.36516956920256644,
-      "uji_dari": "2026-07-30",
-      "uji_sampai": "2026-12-18",
+      "n_train": 163410,
+      "n_test": 27263,
+      "akurasi": 0.6342295418699336,
+      "auc": 0.5574803145210965,
+      "brier": 0.23151449642238062,
+      "baseline_selalu_naik": 0.35498661189157465,
+      "uji_dari": "2026-08-04",
+      "uji_sampai": "2026-12-28",
       "embargo_hari": 5
     }
   ],
   "kalibrasi": [
     {
-      "prediksi": 0.077,
-      "kenyataan": 0.133,
-      "n": 487
+      "prediksi": 0.078,
+      "kenyataan": 0.142,
+      "n": 324
     },
     {
-      "prediksi": 0.158,
-      "kenyataan": 0.183,
-      "n": 2504
+      "prediksi": 0.159,
+      "kenyataan": 0.176,
+      "n": 2297
     },
     {
       "prediksi": 0.263,
-      "kenyataan": 0.321,
-      "n": 8817
+      "kenyataan": 0.323,
+      "n": 8606
     },
     {
       "prediksi": 0.362,
-      "kenyataan": 0.394,
-      "n": 43887
+      "kenyataan": 0.393,
+      "n": 44268
     },
     {
       "prediksi": 0.446,
       "kenyataan": 0.428,
-      "n": 84480
+      "n": 85283
     },
     {
-      "prediksi": 0.534,
-      "kenyataan": 0.466,
-      "n": 21725
+      "prediksi": 0.533,
+      "kenyataan": 0.459,
+      "n": 21025
     },
     {
-      "prediksi": 0.632,
-      "kenyataan": 0.489,
-      "n": 2517
+      "prediksi": 0.633,
+      "kenyataan": 0.498,
+      "n": 2604
     },
     {
-      "prediksi": 0.732,
-      "kenyataan": 0.438,
-      "n": 260
+      "prediksi": 0.734,
+      "kenyataan": 0.426,
+      "n": 251
     },
     {
-      "prediksi": 0.834,
-      "kenyataan": 0.346,
-      "n": 52
+      "prediksi": 0.85,
+      "kenyataan": 0.424,
+      "n": 66
     }
   ],
   "catatan": "Metrik dari walk-forward out-of-sample. Bukan saran finansial."
