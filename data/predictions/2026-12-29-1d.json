@@ -1,0 +1,1 @@
+{"tanggal":"2026-12-29","horizon":"1d","model":{"algoritma":"lightgbm","dilatih":"2026-12-28T21:25:22","akurasi_walk_forward":0.6316,"baseline_selalu_naik":0.371,"auc":0.5934},"disclaimer":"Probabilitas statistik dari data historis. Bukan ramalan, bukan saran finansial.","prediksi":{}}
